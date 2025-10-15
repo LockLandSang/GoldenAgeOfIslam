@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Islamic Golden Age Contributions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'golden-age': {
+                            50: '#fffbeb',
+                            100: '#fef3c7',
+                            200: '#fde68a',
+                            300: '#fcd34d',
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                            700: '#b45309',
+                            800: '#92400e',
+                            900: '#78350f',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Open+Sans:wght@300;400;600&display=swap');
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: #fef9f2;
+            color: #5a3e2b;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Merriweather', serif;
+        }
+        
+        .section-divider {
+            height: 4px;
+            background: linear-gradient(90deg, #f59e0b, #d97706, #b45309);
+            border-radius: 2px;
+            width: 100px;
+            margin: 2rem auto;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .icon-container {
+            background: linear-gradient(135deg, #fde68a, #f59e0b);
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            margin-bottom: 1rem;
+        }
+        
+        .timeline-item {
+            position: relative;
+            padding-left: 30px;
+            margin-bottom: 2rem;
+        }
+        
+        .timeline-item:before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 8px;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background-color: #f59e0b;
+        }
+        
+        .timeline-item:after {
+            content: '';
+            position: absolute;
+            left: 7px;
+            top: 24px;
+            width: 2px;
+            height: calc(100% + 1rem);
+            background-color: #f59e0b;
+        }
+        
+        .timeline-item:last-child:after {
+            display: none;
+        }
+        
+        .quote-box {
+            border-left: 4px solid #f59e0b;
+            padding-left: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .parallax {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-golden-age-700 to-golden-age-900 text-amber-50 py-16 px-4 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">The Islamic Golden Age</h1>
+            <p class="text-xl md:text-2xl text-amber-200 max-w-2xl mx-auto">
+                A period of cultural, economic, and scientific flourishing in the history of Islam
+            </p>
+        </div>
+    </header>
+
+    <!-- Introduction -->
+    <section class="py-16 px-4 bg-amber-50">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-golden-age-800">Historical Context</h2>
+                <div class="section-divider"></div>
+                <p class="text-lg text-golden-age-700 max-w-3xl mx-auto">
+                    Spanning roughly from the 8th to the 13th century, the Islamic Golden Age was a period marked by significant achievements in science, mathematics, medicine, astronomy, and philosophy.
+                </p>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-lg p-6 md:p-8 border border-amber-200">
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="md:w-1/3 mb-6 md:mb-0 flex justify-center">
+                        <div class="bg-gray-200 border-2 border-dashed rounded-xl w-48 h-48 flex items-center justify-center">
+                            <i class="fas fa-book-open text-5xl text-amber-500"></i>
+                        </div>
+                    </div>
+                    <div class="md:w-2/3 md:pl-8">
+                        <p class="text-golden-age-800 leading-relaxed mb-4">
+                            Centered in the Abbasid Caliphate with Baghdad as its intellectual hub, this era saw scholars from diverse backgrounds working together to translate, preserve, and expand upon the knowledge of ancient civilizations including Greek, Persian, Indian, and Chinese texts.
+                        </p>
+                        <p class="text-golden-age-800 leading-relaxed">
+                            The period fostered an environment of intellectual curiosity and cross-cultural exchange that laid the foundation for many modern scientific disciplines. The House of Wisdom in Baghdad became a renowned center of learning where scholars from various cultures collaborated.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contributions -->
+    <section class="py-16 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-golden-age-800">Major Contributions</h2>
+                <div class="section-divider"></div>
+                <p class="text-lg text-golden-age-700 max-w-3xl mx-auto">
+                    The Islamic Golden Age produced groundbreaking advancements that shaped the modern world
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Algebra -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-orange-200 card transition-all duration-300">
+                    <div class="bg-gradient-to-r from-orange-500 to-orange-600 p-6 text-white">
+                        <div class="flex items-center">
+                            <div class="icon-container">
+                                <i class="fas fa-calculator text-2xl text-white"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold ml-4">Algebra</h3>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="bg-gray-200 border-2 border-dashed rounded-xl w-16 h-16 mb-4 mx-auto"></div>
+                        <p class="text-orange-900 mb-4">
+                            The word "algebra" itself comes from the Arabic "al-jabr" meaning "reunion of broken parts". The Persian mathematician Al-Khwarizmi (780-850 CE) is often called the father of algebra for his foundational work "Kitab al-Jabr wa-l-Muqabala" which introduced systematic solutions to linear and quadratic equations.
+                        </p>
+                        <p class="text-orange-900">
+                            His methods laid the base for modern algebraic problem-solving techniques. Other noteworthy contributors include Omar Khayyam who made significant advances in cubic equations and developed geometric algebra.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Medicine -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-amber-200 card transition-all duration-300">
+                    <div class="bg-gradient-to-r from-amber-500 to-amber-600 p-6 text-white">
+                        <div class="flex items-center">
+                            <div class="icon-container">
+                                <i class="fas fa-heartbeat text-2xl text-white"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold ml-4">Medicine</h3>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="bg-gray-200 border-2 border-dashed rounded-xl w-16 h-16 mb-4 mx-auto"></div>
+                        <p class="text-amber-900 mb-4">
+                            Islamic physicians revolutionized medical practice through comprehensive encyclopedias and clinical observations. Ibn Sina (Avicenna, 980-1037 CE) authored "The Canon of Medicine", a 14-volume medical encyclopedia that became a standard text in European and Islamic medical schools for centuries.
+                        </p>
+                        <p class="text-amber-900">
+                            Al-Razi (Rhazes, 854-925 CE) made groundbreaking contributions to clinical medicine, differentiating between smallpox and measles. Islamic hospitals (bimaristans) were among the first to have separate wards, medical students, and standardized care protocols.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Astronomy -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-yellow-200 card transition-all duration-300">
+                    <div class="bg-gradient-to-r from-yellow-500 to-yellow-600 p-6 text-white">
+                        <div class="flex items-center">
+                            <div class="icon-container">
+                                <i class="fas fa-star text-2xl text-white"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold ml-4">Astronomy</h3>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="bg-gray-200 border-2 border-dashed rounded-xl w-16 h-16 mb-4 mx-auto"></div>
+                        <p class="text-yellow-900 mb-4">
+                            Islamic astronomers built upon Greek, Indian, and Persian traditions while making significant original contributions. Al-Battani (858-929 CE) improved measurements of the solar year and trigonometric calculations. The invention of numerous astronomical instruments occurred during this period.
+                        </p>
+                        <p class="text-yellow-900">
+                            Nasir al-Din al-Tusi (1201-1274 CE) developed the Tusi couple, a mathematical technique that influenced later astronomers including Copernicus. The establishment of major observatories in Baghdad, Damascus, and Samarkand advanced observational astronomy.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="py-16 px-4 bg-amber-100">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-golden-age-800">Historical Timeline</h2>
+                <div class="section-divider"></div>
+                <p class="text-lg text-golden-age-700 max-w-3xl mx-auto">
+                    Key milestones of the Islamic Golden Age
+                </p>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-lg p-6 md:p-8">
+                <div class="timeline-item">
+                    <h3 class="text-xl font-bold text-golden-age-700">750 CE</h3>
+                    <p class="text-golden-age-800">Establishment of the Abbasid Caliphate with Baghdad as the capital</p>
+                </div>
+                
+                <div class="timeline-item">
+                    <h3 class="text-xl font-bold text-golden-age-700">830 CE</h3>
+                    <p class="text-golden-age-800">Foundation of the House of Wisdom in Baghdad</p>
+                </div>
+                
+                <div class="timeline-item">
+                    <h3 class="text-xl font-bold text-golden-age-700">825 CE</h3>
+                    <p class="text-golden-age-800">Al-Khwarizmi writes "Kitab al-Jabr wa-l-Muqabala"</p>
+                </div>
+                
+                <div class="timeline-item">
+                    <h3 class="text-xl font-bold text-golden-age-700">854-925 CE</h3>
+                    <p class="text-golden-age-800">Life of Al-Razi (Rhazes), pioneering physician and chemist</p>
+                </div>
+                
+                <div class="timeline-item">
+                    <h3 class="text-xl font-bold text-golden-age-700">980-1037 CE</h3>
+                    <p class="text-golden-age-800">Life of Ibn Sina (Avicenna), author of "The Canon of Medicine"</p>
+                </div>
+                
+                <div class="timeline-item">
+                    <h3 class="text-xl font-bold text-golden-age-700">1258 CE</h3>
+                    <p class="text-golden-age-800">Mongol invasion of Baghdad marks the end of the Golden Age</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Legacy -->
+    <section class="py-16 px-4">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-golden-age-800">Lasting Legacy</h2>
+                <div class="section-divider"></div>
+                <p class="text-lg text-golden-age-700 max-w-3xl mx-auto">
+                    The enduring impact of Islamic Golden Age contributions
+                </p>
+            </div>
+            
+            <div class="quote-box">
+                <p class="text-xl italic text-golden-age-800">
+                    "The contributions of Islamic scholars during the Golden Age preserved and expanded human knowledge, serving as a bridge between ancient wisdom and the European Renaissance."
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
+                <div class="bg-gradient-to-br from-amber-50 to-orange-50 rounded-xl p-6 border border-amber-200">
+                    <h3 class="text-xl font-bold text-golden-age-700 mb-4">Scientific Method</h3>
+                    <p class="text-golden-age-800">
+                        Islamic scholars emphasized empirical observation and experimentation, laying groundwork for the modern scientific method. Figures like Ibn al-Haytham (Alhazen) pioneered controlled experiments in optics.
+                    </p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-amber-50 to-orange-50 rounded-xl p-6 border border-amber-200">
+                    <h3 class="text-xl font-bold text-golden-age-700 mb-4">Knowledge Preservation</h3>
+                    <p class="text-golden-age-800">
+                        Through translation movements, Islamic scholars preserved and transmitted ancient Greek, Persian, and Indian texts that might otherwise have been lost to history.
+                    </p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-amber-50 to-orange-50 rounded-xl p-6 border border-amber-200">
+                    <h3 class="text-xl font-bold text-golden-age-700 mb-4">Institutional Innovation</h3>
+                    <p class="text-golden-age-800">
+                        The establishment of hospitals, universities, and libraries during this period created models for modern educational and medical institutions.
+                    </p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-amber-50 to-orange-50 rounded-xl p-6 border border-amber-200">
+                    <h3 class="text-xl font-bold text-golden-age-700 mb-4">Cultural Exchange</h3>
+                    <p class="text-golden-age-800">
+                        The Golden Age fostered an environment where scholars of different faiths and backgrounds collaborated, demonstrating the power of intellectual diversity.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-golden-age-800 to-golden-age-900 text-amber-200 py-12 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Islamic Golden Age</h3>
+                    <p class="text-amber-300">
+                        Celebrating the advancement of human knowledge through cross-cultural collaboration and scientific inquiry.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Key Figures</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-star text-amber-400 mr-2"></i>
+                            <span>Al-Khwarizmi - Mathematics</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-star text-amber-400 mr-2"></i>
+                            <span>Ibn Sina - Medicine</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-star text-amber-400 mr-2"></i>
+                            <span>Al-Battani - Astronomy</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-star text-amber-400 mr-2"></i>
+                            <span>Al-Razi - Medicine</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Resources</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-book text-amber-400 mr-2"></i>
+                            <span>The House of Wisdom</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-book text-amber-400 mr-2"></i>
+                            <span>The Canon of Medicine</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-book text-amber-400 mr-2"></i>
+                            <span>Book of Optics</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-amber-700 mt-8 pt-8 text-center">
+                <p>© <span id="currentYear">2023</span> Islamic Golden Age Contributions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Set current year in footer
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
+
